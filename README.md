@@ -4,7 +4,7 @@
 
 ## 1. Research Overview
 
-This repository contains the frozen computational baseline, analysis scripts, derived numerical datasets, validation suite, and LaTeX manuscript sources supporting:
+This repository contains the frozen computational baseline, analysis scripts, derived numerical datasets, and validation suite supporting:
 
 > **Convention Sensitivity of Standard Model Hawking-Emission Prescriptions in Primordial Black Hole Evaporation**  
 > *(Computational research repository; manuscript files are maintained separately for journal submission.)*
@@ -18,7 +18,7 @@ This work investigates the **convention sensitivity** of semi-analytic Standard 
 1. Quantify the sensitivity of semi-analytic $f_{\mathrm{SM}}(M)$ across four threshold conventions (**Variants C, A, B, D**) over $M \in [10^8, 10^{18}]\text{ g}$.
 2. Perform channel-resolved comparisons against externally generated **BlackHawk v3.0** primary spectra ($10^{13}$, $5\times 10^{14}$, $10^{16}$, and $10^{18}\text{ g}$).
 3. Propagate threshold-convention differences into integrated Schwarzschild PBH lifetimes $\tau(M_0)$ and critical evaporation masses $M_*$ at $t_{\mathrm{age}} = 13.7$ and $13.8\text{ Gyr}$.
-4. Separate **Variant D**'s massless-gluon offset at $10^{18}\text{ g}$ across its three reference baselines: vs. **Variant C** ($+96.00\%$), vs. **refined BlackHawk** ($E_{\min}=10^{-8}\text{ GeV}$, $+95.95\%$), and vs. **snapshot BlackHawk** ($E_{\min}=10^{-5}\text{ GeV}$, $+96.24\%$).
+4. Separate **Variant D**'s massless-gluon offset at $10^{18}\text{ g}$ across its three reference baselines: vs. **Variant C** (+96.00%), vs. **refined BlackHawk** ($E_{\min}=10^{-8}\text{ GeV}$, +95.95%), and vs. **snapshot BlackHawk** ($E_{\min}=10^{-5}\text{ GeV}$, +96.24%).
 
 ---
 
@@ -114,7 +114,7 @@ python validation/numerical_checks.py
 These verify:
 - Frozen notebook SHA-256 (`c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e`) and exact Variant C parity.
 - All $f_{\mathrm{SM}}(M)$ ablation tables, relative sensitivities, and BlackHawk normalization checks.
-- The explicit baseline distinction between Variant D vs. Variant C ($+96.00\%$ at $10^{18}\text{ g}$), vs. refined BlackHawk ($+95.95\%$), and vs. snapshot BlackHawk ($+96.24\%$).
+- The explicit baseline distinction between Variant D vs. Variant C (+96.00% at $10^{18}\text{ g}$), vs. refined BlackHawk (+95.95%), and vs. snapshot BlackHawk (+96.24%).
 - Archived BlackHawk benchmark data normalization (distinct from live BlackHawk v3.0 C execution, which is `NOT TESTED` locally).
 - Channel-wise residuals, integrated lifetime shifts, and critical masses $M_*$ at $13.7$ and $13.8\text{ Gyr}$.
 - Presence of all 8 generated experiment figures and SHA-256 manifest (`SHA256SUMS.txt`).
@@ -158,8 +158,8 @@ Generated PNGs are saved inside `experiments/publication_evidence/`, `experiment
 ## 11. Limitations
 
 1. **Convention Sensitivity vs. New Physics**: Reported differences quantify sensitivity to semi-analytic threshold prescriptions, not physical QCD confinement modeling or full spin-dependent greybody calculations.
-2. **Sparse BlackHawk Anchor Grid**: The interpolated BlackHawk lifetime comparison at $10^{18}\text{ g}$ ($1.737\times 10^{20}\text{ yr}$ vs. Variant C's $1.974\times 10^{20}\text{ yr}$, $-12.04\%$) is dominated by sparse anchor spacing between $10^{16}$ and $10^{18}\text{ g}$.
-3. **External Execution**: Live BlackHawk v3.0 binary execution and local `pdflatex` compilation are not available on the Windows verification host.
+2. **Sparse BlackHawk Anchor Grid**: The interpolated BlackHawk lifetime comparison at $10^{18}\text{ g}$ ($1.737\times 10^{20}\text{ yr}$ vs. Variant C's $1.974\times 10^{20}\text{ yr}$, −12.04%) is dominated by sparse anchor spacing between $10^{16}$ and $10^{18}\text{ g}$.
+3. **External Execution**: Live BlackHawk v3.0 execution is not included in this repository; the archived BlackHawk summary outputs in `BlackHoleLife_Benchmark/` are used for all comparisons. The manuscript is maintained separately and is not compiled here.
 
 ---
 
