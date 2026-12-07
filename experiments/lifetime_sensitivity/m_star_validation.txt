@@ -1,0 +1,9 @@
+Critical Evaporation Mass M* — Validation Log
+Generated: 2026-12-07T23:50:19
+Frozen Notebook SHA-256: c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e
+------------------------------------------------------------------------
+[PASS] 1. Frozen notebook SHA-256 unchanged
+[PASS] 2. Parity with lifetime_comparison.csv (5e14 g): max_rel=2.794e-13
+[PASS] 3. Strict monotonicity over [4e14, 1.5e15] g: all=True
+[PASS] 4. Brent root quad residuals: max_rel=2.635e-14
+[PASS] 5. Independent DOP853 ODE residuals at M*: max_rel=1.176e-10

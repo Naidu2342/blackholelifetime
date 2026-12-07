@@ -1,0 +1,9 @@
+# Figure Captions (Neutral Manuscript Drafts)
+
+- **Figure 1 (`fig1_convention_sensitivity.png`)**: Effective Standard Model Hawking emission proxy $f_{\mathrm{SM}}(M)$ evaluated across six benchmark black-hole masses ($10^8$ to $10^{18}\text{ g}$) for four threshold conventions in BlackHoleLife: Variant C (frozen default, $\Lambda_{\mathrm{QCD}} = 200\text{ MeV}$ floor on all quarks and gluons), Variant A (bare $u, d$ masses with $\Lambda_{\mathrm{QCD}}$ retained for $s$ and gluons), Variant B (bare masses for all six quark flavors with $\Lambda_{\mathrm{QCD}}$ retained for gluons), and Variant D (Variant B with massless gluons).
+
+- **Figure 2 (`fig2_relative_sensitivity.png`)**: Relative sensitivity $100 \times (f_{\mathrm{variant}} - f_C) / f_C$ [%] of Variants A, B, and D relative to the frozen BlackHoleLife baseline C across $10^8$–$10^{18}\text{ g}$. Curves quantify deterministic sensitivity to threshold conventions rather than statistical uncertainty.
+
+- **Figure 3 (`fig3_blackhawk_comparison.png`)**: Comparison of BlackHoleLife exponential-proxy Variants B and D against historical BlackHawk v3.0 primary-spectrum benchmark outputs (`ratio_to_f1`, `primary_only = 1`, `grav = 0`) at $10^{13}$, $5\times 10^{14}$, $10^{16}$, and $10^{18}\text{ g}$. Because BlackHoleLife uses an exponential threshold approximation while BlackHawk integrates energy-dependent greybody factors, the comparison reflects both threshold-convention and methodological differences.
+
+- **Figure 4 (`fig4_gluon_power_fractions.png`)**: Historical BlackHawk v3.0 primary gluon power fraction [%] at $10^{13}$, $5\times 10^{14}$, $10^{16}$, and $10^{18}\text{ g}$ extracted verbatim from `channel_power_fractions.csv`. Plotted on a linear vertical scale to preserve the vanishing gluon fraction at $10^{16}\text{ g}$ ($1.22\times 10^{-75}$) and exact zero at $10^{18}\text{ g}$ ($0.0\%$) without introducing artificial logarithmic floors.

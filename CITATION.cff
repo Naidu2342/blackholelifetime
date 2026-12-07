@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Convention Sensitivity of Standard Model Hawking-Emission Prescriptions in Primordial Black Hole Evaporation"
+message: "If you use this software or reproducibility archive, please cite the manuscript and software record below."
+type: software
+authors:
+  - given-names: "Lakshmi Narayana Naidu"
+    family-names: "Rapeta"
+    email: "rapetanaidu478@gmail.com"
+    orcid: "https://orcid.org/0009-0001-5855-2225"
+    affiliation: "Department of Artificial Intelligence and Machine Learning, Dadi Institute of Engineering and Technology, Andhra Pradesh, India"
+keywords:
+  - primordial black holes
+  - Hawking radiation
+  - BlackHawk
+  - evaporation lifetime
+  - QCD threshold prescription
+  - reproducibility
+# Replace with the minted Zenodo DOI and repository URL after GitHub release / Zenodo archival:
+# doi: "10.5281/zenodo.PENDING"
+# repository-code: "https://github.com/<USERNAME>/<REPO>"
+preferred-citation:
+  type: article
+  title: "Convention Sensitivity of Standard Model Hawking-Emission Prescriptions in Primordial Black Hole Evaporation"
+  authors:
+    - given-names: "Lakshmi Narayana Naidu"
+      family-names: "Rapeta"
+      orcid: "https://orcid.org/0009-0001-5855-2225"
+  year: 2026
+  notes: "Preprint / Open Journal of Astrophysics submission (arXiv and Zenodo DOI pending)."

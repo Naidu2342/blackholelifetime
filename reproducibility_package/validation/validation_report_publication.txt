@@ -1,0 +1,13 @@
+BlackHoleLife Publication Evidence Package — Validation Report
+Generated: 2026-11-27T00:45:49
+Frozen Notebook SHA-256: c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e
+------------------------------------------------------------------------
+[PASS] 1. Notebook SHA-256 unchanged: c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e
+[PASS] 2. Variant C exact parity with frozen baseline: max_diff=0.000e+00
+[PASS] 3. Variant B consistent with prior ablation: max_diff=3.800e-05
+[PASS] 4. Variant D deterministic reproducibility (5e14 g): diff=0.000e+00
+[PASS] 5. Relative deviations recalculated from source: max_err < 1e-12
+[PASS] 6. BlackHawk comparison values transferred verbatim: 4/4 exact string matches
+[PASS] 7. Gluon fractions transferred verbatim: 4/4 exact string matches
+[PASS] 8. All 4 figures generated and non-empty: 4 PNG files at 300 DPI
+[PASS] 9. Historical benchmark CSVs untouched: summary_sha=a031f4896ace...

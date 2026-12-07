@@ -1,0 +1,40 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Backup and temporary editor files
+*.bak
+*.bak[0-9]*
+*.bak.ipynb
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# LaTeX build artifacts (keep .tex, .bib, .cls, and figures)
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+manuscript/*.log
+manuscript/*.out
+manuscript/*.synctex.gz
+manuscript/*.toc
+manuscript/main.pdf
+
+# Archive bundles, external BlackHawk source/tables, and unrelated prototype dirs
+*.zip
+node_modules/
+BlackHawk_Audit_Package/
+Template_OJA__4_/
+frontend/
+backend/
+BlackHoleLife_Final_Project_Report.pdf
+BlackHoleLife_Complete_Research_Handnotes.html

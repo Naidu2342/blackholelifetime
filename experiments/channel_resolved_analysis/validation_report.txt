@@ -1,0 +1,11 @@
+Channel-Resolved BlackHawk vs BlackHoleLife Variant B — Validation Report
+Generated: 2026-12-07T23:50:12
+Frozen Notebook SHA-256: c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e
+------------------------------------------------------------------------
+[PASS] 1. Frozen notebook SHA-256 unchanged: c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e
+[PASS] 2. BlackHawk channel fractions sum to 1.0: max_err=2.220e-16
+[PASS] 3. Photon+neutrinos baseline near 1.0: max_diff=0.001220
+[PASS] 4. Variant B total matches prior ablation: max_diff=1.776e-15
+[PASS] 5. Sum(BH channel f-contrib) == BH f-proxy: max_err=8.882e-16
+------------------------------------------------------------------------
+Overall Status: ALL CHECKS PASS

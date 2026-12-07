@@ -1,0 +1,10 @@
+name: blackholelife-repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.3.1
+  - scipy=1.17.1
+  - matplotlib=3.10.9
+  - jupyterlab
+  - pip

@@ -1,0 +1,5 @@
+# Verified computational dependencies for BlackHoleLife reproducibility scripts
+# Tested on Python 3.13.14 (Windows 11)
+numpy==2.3.1
+scipy==1.17.1
+matplotlib==3.10.9
