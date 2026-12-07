@@ -1,5 +1,7 @@
 # Convention Sensitivity of Standard Model Hawking-Emission Prescriptions in Primordial Black Hole Evaporation
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## 1. Research Overview
 
 This repository contains the frozen computational baseline, analysis scripts, derived numerical datasets, validation suite, and LaTeX manuscript sources supporting:
@@ -38,6 +40,7 @@ This work investigates the **convention sensitivity** of semi-analytic Standard 
 ```text
 .
 ├── README.md                          # Project overview, reproduction, and citation guide
+├── LICENSE                            # MIT License
 ├── CITATION.cff                       # Citation metadata (Zenodo DOI pending archival)
 ├── requirements.txt                   # Pinned Python dependencies
 ├── SHA256SUMS.txt                     # SHA-256 manifest for computational research artifacts
@@ -162,8 +165,21 @@ Generated PNGs are saved inside `experiments/publication_evidence/`, `experiment
 
 ## 12. Citation & Licensing
 
-See [CITATION.cff](CITATION.cff) for structured citation metadata (Zenodo DOI and repository URL placeholders are marked pending archival).  
-**License**: Pending author selection (recommended: MIT or BSD-3-Clause for code; CC BY 4.0 for data and figures).
+### Citation
+
+See [CITATION.cff](CITATION.cff) for structured citation metadata (Zenodo DOI and repository URL placeholders are marked pending archival).
+
+### License
+
+This repository (code, derived data, figures, and documentation) is released under the **MIT License**. See the [LICENSE](LICENSE) file for the full text.
+
+```text
+MIT License
+
+Copyright (c) 2026 Lakshmi Narayana Naidu Rapeta
+```
+
+**Third-party material.** The archived BlackHawk v3.0 summary outputs and configuration files in `BlackHoleLife_Benchmark/` were generated with the external [BlackHawk](https://blackhawk.hepforge.org/) code (Arbey & Auffinger 2019, 2021), which is not redistributed here and remains under its own license. Please cite BlackHawk if you reuse those benchmarks.
 
 ---
 
