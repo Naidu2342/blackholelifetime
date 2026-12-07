@@ -3,7 +3,7 @@ Phase 6 — Independent Numerical Verification & Provenance Manifest (READ-ONLY)
 
 Performs independent cross-checks using Gauss-Legendre quadrature in ln(M)
 (independent of scipy.integrate.quad in u=M^3 and DOP853 ODE) and builds
-research_audit/provenance_manifest.csv with SHA-256 hashes of all key assets.
+validation/provenance_manifest.csv with SHA-256 hashes of all key assets.
 """
 
 from __future__ import annotations
@@ -19,7 +19,8 @@ from scipy.optimize import brentq
 
 ROOT = Path(__file__).resolve().parent.parent
 NOTEBOOK_PATH = ROOT / "black_hole_life_updated.ipynb"
-AUDIT_DIR = ROOT / "research_audit"
+AUDIT_DIR = ROOT / "validation"
+AUDIT_DIR.mkdir(parents=True, exist_ok=True)
 OUT_MANIFEST = AUDIT_DIR / "provenance_manifest.csv"
 OUT_XCHECK = AUDIT_DIR / "phase6_independent_crosscheck.csv"
 
@@ -111,9 +112,8 @@ def main() -> None:
         ROOT / "experiments" / "lifetime_sensitivity" / "audit_bh_interpolation.py",
         ROOT / "experiments" / "lifetime_sensitivity" / "bh_interpolation_robustness.csv",
         ROOT / "experiments" / "run_full_validation.py",
-        ROOT / "manuscript" / "main.tex",
-        ROOT / "manuscript" / "references.bib",
-        ROOT / "manuscript" / "openjournal.cls",
+        ROOT / "validation" / "numerical_checks.py",
+        ROOT / "validation" / "checksum_verification.py",
     ]
     manifest_rows = []
     for p in asset_paths:

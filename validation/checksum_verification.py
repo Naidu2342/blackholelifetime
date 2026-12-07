@@ -3,18 +3,17 @@
 SHA-256 Checksum Verification Script for BlackHoleLife.
 
 Purpose:
-    Verify integrity of the frozen baseline notebook, root SHA256SUMS.txt
-    manifest, and reproducibility_package/SHA256SUMS.csv manifest.
+    Verify integrity of the frozen baseline notebook and root SHA256SUMS.txt
+    manifest.
 
 Inputs (repository-relative):
     - SHA256SUMS.txt
-    - reproducibility_package/SHA256SUMS.csv
 
 Outputs:
     - Stdout PASS / FAIL / NOT TESTED summary
 
 Dependencies:
-    Python >= 3.10 standard library (csv, hashlib, pathlib)
+    Python >= 3.10 standard library (hashlib, pathlib)
 
 Usage:
     python validation/checksum_verification.py
@@ -22,7 +21,6 @@ Usage:
 
 from __future__ import annotations
 
-import csv
 import hashlib
 import pathlib
 
@@ -77,12 +75,7 @@ def main() -> int:
     for err in e1:
         print(f"  - {err}")
 
-    s2, n2, e2 = verify_package_manifest()
-    print(f"[{s2}] reproducibility_package/SHA256SUMS.csv ({n2} files checked)")
-    for err in e2:
-        print(f"  - {err}")
-
-    if "FAIL" in (s1, s2):
+    if s1 == "FAIL":
         return 1
     return 0
 

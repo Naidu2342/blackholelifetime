@@ -4,7 +4,7 @@ Comprehensive Isolated Numerical Validation Suite for BlackHoleLife.
 Executes all frozen-engine validation tests (without modifying the notebook) plus
 isolated dimensional, unit, boundary, solver-convergence, quadrature, BlackHawk
 integration, channel-normalization, input-validation, and reproducibility checks.
-Generates research_audit/validation_report.md from actual execution results.
+Generates validation/full_validation_report.md from actual execution results.
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ from scipy.integrate import quad
 
 ROOT = Path(__file__).resolve().parent.parent
 NOTEBOOK_PATH = ROOT / "black_hole_life_updated.ipynb"
-OUT_MD = ROOT / "research_audit" / "validation_report.md"
+OUT_MD = ROOT / "validation" / "full_validation_report.md"
 EXPECTED_SHA256 = "c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e"
 
 

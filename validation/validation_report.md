@@ -1,6 +1,6 @@
 # Repository Numerical Validation Report
 
-- **Generated (UTC)**: `2026-12-07T18:20:37Z`
+- **Generated (UTC)**: `2026-12-07T18:53:02Z`
 - **Frozen Notebook SHA-256**: `c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e`
 - **Summary**: `9 PASS`, `0 FAIL`, `1 NOT TESTED`
 
@@ -14,5 +14,5 @@
 | 6. Channel-wise residuals (Variant B vs BlackHawk) | **PASS** | 1e13 (-13.11%), 5e14 (-9.78%), 1e16 (-27.84%) verified |
 | 7. PBH lifetime ratios & percentage shifts | **PASS** | Peak B vs C at 2e15g=-65.59%; tau_C(1e18g)=1.9744e+20 yr; tau_BH(1e18g)=1.7367e+20 yr |
 | 8. Critical mass M* (13.7 Gyr & 13.8 Gyr) | **PASS** | 13.8 Gyr (C=5.7220e+14, B=7.3390e+14, BH=7.6054e+14); 13.7 Gyr (C=5.7107e+14, B=7.3224e+14, BH=7.5878e+14) |
-| 9. Manuscript figures presence & non-empty | **PASS** | 6/6 manuscript PNGs verified (missing=[]) |
+| 9. Generated experiment figures presence & non-empty | **PASS** | 8/8 experiment PNGs verified (missing=[]) |
 | 10. Live BlackHawk v3.0 C binary execution | **NOT TESTED** | External Linux/GCC BlackHawk v3.0 binaries are not bundled in this repository; verified against archived benchmark CSVs. |

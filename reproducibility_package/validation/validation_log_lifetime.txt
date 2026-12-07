@@ -1,9 +1,0 @@
-PBH Lifetime Sensitivity Experiment — Validation Log
-Generated: 2026-11-27T20:49:27
-Frozen Notebook SHA-256: c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e
-------------------------------------------------------------------------
-[PASS] 1. Frozen notebook SHA-256 unchanged
-[FAIL] 2. Variant C matches frozen corrected_lifetime_years: max_rel=2.619e-07
-[PASS] 3. Quad vs DOP853 ODE agreement: max_rel=1.029e-12
-[PASS] 4. Quad tolerance convergence (1e-9 vs 1e-12): max_rel=1.089e-13
-[PASS] 5. M_min boundary insensitivity: max_rel=0.000e+00

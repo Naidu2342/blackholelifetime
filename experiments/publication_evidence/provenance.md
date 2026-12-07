@@ -1,6 +1,6 @@
 # Provenance & Reproducibility Record
 
-- **Execution Timestamp**: `2026-12-07T23:50:09`
+- **Execution Timestamp**: `2026-12-08T00:20:39`
 - **Python Version**: `3.13.14` (Windows-11-10.0.26300-SP0)
 - **Libraries**: `numpy 2.3.1`, `scipy 1.17.1`, `matplotlib 3.10.9`
 - **Generator Script**: `experiments/generate_publication_evidence.py`

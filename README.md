@@ -5,7 +5,7 @@
 This repository contains the frozen computational baseline, analysis scripts, derived numerical datasets, validation suite, and LaTeX manuscript sources supporting:
 
 > **Convention Sensitivity of Standard Model Hawking-Emission Prescriptions in Primordial Black Hole Evaporation**  
-> *Target submission: arXiv (`astro-ph.CO`) and The Open Journal of Astrophysics (OJA)*
+> *(Computational research repository; manuscript files are maintained separately for journal submission.)*
 
 This work investigates the **convention sensitivity** of semi-analytic Standard Model Hawking-emission prescriptions $f_{\mathrm{SM}}(M)$ to particle-threshold definitions in primordial black hole (PBH) evaporation. In particular, it quantifies how switching between a phenomenological $200\text{ MeV}$ QCD confinement floor (`Variant C`, frozen baseline) and bare PDG quark-mass thresholds (`Variants A, B`) or massless gluons (`Variant D`, diagnostic) affects instantaneous mass-loss rates, integrated PBH lifetimes $\tau(M_0)$, and critical evaporation masses $M_*$, alongside an external comparison with **BlackHawk v3.0** (`primary_only = 1`).
 
@@ -40,16 +40,9 @@ This work investigates the **convention sensitivity** of semi-analytic Standard 
 ├── README.md                          # Project overview, reproduction, and citation guide
 ├── CITATION.cff                       # Citation metadata (Zenodo DOI pending archival)
 ├── requirements.txt                   # Pinned Python dependencies
-├── environment.yml                    # Conda environment specification
-├── SHA256SUMS.txt                     # Root SHA-256 manifest for key repository artifacts
-├── .gitignore                         # Ignores caches, backups, LaTeX build files, and zips
+├── SHA256SUMS.txt                     # SHA-256 manifest for computational research artifacts
+├── .gitignore                         # Ignores caches, backups, local artifacts, and zips
 ├── black_hole_life_updated.ipynb      # Frozen baseline notebook (v0.2-research-freeze)
-│
-├── manuscript/                        # OJA / arXiv LaTeX manuscript
-│   ├── main.tex
-│   ├── references.bib
-│   ├── openjournal.cls
-│   └── figs/                          # 6 publication figures referenced by main.tex
 │
 ├── experiments/                       # Reproducible analysis, lifetime, M*, and figure scripts
 │   ├── qcd_quark_ablation.py
@@ -62,13 +55,11 @@ This work investigates the **convention sensitivity** of semi-analytic Standard 
 │   └── improved_figures/
 │
 ├── BlackHoleLife_Benchmark/           # Archived external BlackHawk v3.0 summary CSVs & configs
-├── reproducibility_package/           # Self-contained submission package + SHA256SUMS.csv
-├── validation/                        # Consolidated numerical & checksum verification scripts
-│   ├── numerical_checks.py
-│   ├── checksum_verification.py
-│   └── validation_report.md
-├── docs/                              # Methodology, reproducibility, changelog, and audit report
-└── research_audit/                    # Detailed phase-by-phase provenance & audit logs
+└── validation/                        # Consolidated numerical & checksum verification scripts
+    ├── numerical_checks.py
+    ├── checksum_verification.py
+    ├── validation_report.md
+    └── full_validation_report.md
 ```
 
 ---
@@ -85,13 +76,6 @@ source .venv/bin/activate
 .venv\Scripts\Activate.ps1
 
 pip install -r requirements.txt
-```
-
-Alternatively, using Conda:
-
-```bash
-conda env create -f environment.yml
-conda activate blackholelife-repro
 ```
 
 ---
@@ -111,7 +95,7 @@ python experiments/phase6_independent_verification.py
 python experiments/run_full_validation.py
 ```
 
-See [docs/reproducibility.md](docs/reproducibility.md) for expected outputs, external BlackHawk v3.0 setup, and LaTeX compilation commands (`pdflatex` + `bibtex`).
+All generated figures and CSV tables are stored in `experiments/`; validation reports are written to `validation/`.
 
 ---
 
@@ -130,7 +114,7 @@ These verify:
 - The explicit baseline distinction between Variant D vs. Variant C ($+96.00\%$ at $10^{18}\text{ g}$), vs. refined BlackHawk ($+95.95\%$), and vs. snapshot BlackHawk ($+96.24\%$).
 - Archived BlackHawk benchmark data normalization (distinct from live BlackHawk v3.0 C execution, which is `NOT TESTED` locally).
 - Channel-wise residuals, integrated lifetime shifts, and critical masses $M_*$ at $13.7$ and $13.8\text{ Gyr}$.
-- Presence of all 6 manuscript figures and SHA-256 manifests (`SHA256SUMS.txt` and `reproducibility_package/SHA256SUMS.csv`).
+- Presence of all 8 generated experiment figures and SHA-256 manifest (`SHA256SUMS.txt`).
 
 Latest verification results are recorded in [validation/validation_report.md](validation/validation_report.md).
 
@@ -147,13 +131,13 @@ python experiments/lifetime_sensitivity/run_lifetime_sensitivity.py
 python experiments/improved_figures/generate_improved_figures.py
 ```
 
-Manuscript-ready PNGs are stored in `manuscript/figs/` and mirrored in `reproducibility_package/figures/`.
+Generated PNGs are saved inside `experiments/publication_evidence/`, `experiments/channel_resolved_analysis/`, `experiments/lifetime_sensitivity/`, and `experiments/improved_figures/`.
 
 ---
 
 ## 9. Data Availability
 
-- **Generated Results**: Stored in `experiments/publication_evidence/`, `experiments/channel_resolved_analysis/`, `experiments/lifetime_sensitivity/`, and `reproducibility_package/results/`.
+- **Generated Results**: Stored in `experiments/publication_evidence/`, `experiments/channel_resolved_analysis/`, and `experiments/lifetime_sensitivity/`.
 - **Externally Sourced Reference Data**: Archived **BlackHawk v3.0** six-mass benchmark summaries and parameter configs are stored in `BlackHoleLife_Benchmark/benchmark_snapshot/` and `BlackHoleLife_Benchmark/verify_configs/`. Raw BlackHawk C binaries and greybody tables are external dependencies and are not redistributed here.
 
 ---
@@ -164,7 +148,7 @@ Manuscript-ready PNGs are stored in `manuscript/figs/` and mirrored in `reproduc
 - `numpy==2.3.1`
 - `scipy==1.17.1`
 - `matplotlib==3.10.9`
-- **External (Optional / Not Bundled)**: BlackHawk v3.0 (Linux/GCC) for regenerating raw primary spectra; TeX Live / MiKTeX / Overleaf (`pdflatex`, `bibtex`, `openjournal.cls`) for compiling `manuscript/main.tex`.
+- **External (Optional / Not Bundled)**: BlackHawk v3.0 (Linux/GCC) for regenerating raw primary spectra from `BlackHoleLife_Benchmark/verify_configs/`.
 
 ---
 
@@ -179,7 +163,7 @@ Manuscript-ready PNGs are stored in `manuscript/figs/` and mirrored in `reproduc
 ## 12. Citation & Licensing
 
 See [CITATION.cff](CITATION.cff) for structured citation metadata (Zenodo DOI and repository URL placeholders are marked pending archival).  
-**License**: Pending author selection (recommended: MIT or BSD-3-Clause for code; CC BY 4.0 for manuscript, figures, and data; see [docs/reproducibility.md](docs/reproducibility.md)).
+**License**: Pending author selection (recommended: MIT or BSD-3-Clause for code; CC BY 4.0 for data and figures).
 
 ---
 

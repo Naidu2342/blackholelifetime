@@ -248,21 +248,23 @@ def main() -> int:
 
     run_check(results, "8. Critical mass M* (13.7 Gyr & 13.8 Gyr)", check_m_star)
 
-    # 9. Manuscript figures consistency
+    # 9. Experiment & figure-generation outputs presence & non-empty
     def check_figures() -> tuple[str, str]:
         expected_figs = [
-            "manuscript/figs/fig1_convention_sensitivity.png",
-            "manuscript/figs/fig2_relative_sensitivity.png",
-            "manuscript/figs/fig3_blackhawk_comparison.png",
-            "manuscript/figs/fig_channel_resolved_comparison.png",
-            "manuscript/figs/fig_lifetime_sensitivity_v2.png",
-            "manuscript/figs/fig_m_star_comparison.png",
+            "experiments/publication_evidence/fig1_convention_sensitivity.png",
+            "experiments/publication_evidence/fig2_relative_sensitivity.png",
+            "experiments/publication_evidence/fig3_blackhawk_comparison.png",
+            "experiments/publication_evidence/fig4_gluon_power_fractions.png",
+            "experiments/channel_resolved_analysis/fig_channel_resolved_comparison.png",
+            "experiments/lifetime_sensitivity/fig_lifetime_sensitivity.png",
+            "experiments/improved_figures/fig_lifetime_sensitivity_v2.png",
+            "experiments/improved_figures/fig_m_star_comparison.png",
         ]
         missing = [f for f in expected_figs if not (ROOT / f).exists() or (ROOT / f).stat().st_size == 0]
         ok = len(missing) == 0
-        return ("PASS" if ok else "FAIL"), f"6/6 manuscript PNGs verified (missing={missing})"
+        return ("PASS" if ok else "FAIL"), f"8/8 experiment PNGs verified (missing={missing})"
 
-    run_check(results, "9. Manuscript figures presence & non-empty", check_figures)
+    run_check(results, "9. Generated experiment figures presence & non-empty", check_figures)
 
     # 10. External BlackHawk binary execution (explicitly NOT TESTED on Windows)
     results.append(

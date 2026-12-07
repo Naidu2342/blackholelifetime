@@ -1,7 +1,7 @@
 # Methodology & Scientific Interpretation
 
 ## 1. Calculation Protocol
-All calculations were performed in read-only mode by [run_channel_resolved_analysis.py](file:///C:/Users/Naidu/Downloads/blackholelifenewup/experiments/channel_resolved_analysis/run_channel_resolved_analysis.py):
+All calculations were performed in read-only mode by [run_channel_resolved_analysis.py](run_channel_resolved_analysis.py):
 1. **Frozen Engine Verification**: Verified `black_hole_life_updated.ipynb` SHA-256 (`c6e0a7a749eaff529c43d77ab23297da9e4f3699bd5bc8205b909c9dcf61c38e`) and loaded `SM_MASSIVE_CHANNELS`, `hawking_temperature_K`, `kB`, and `eV_to_J` without modification.
 2. **Historical BlackHawk Data (Measured)**: Read `benchmark_summary.csv` (`ratio_to_f1`, i.e., `f-proxy` normalized to $5.34 \times 10^{25}\text{ g}^3\text{s}^{-1} / M_g^2$) and `channel_power_fractions.csv` (`fraction = P_channel / P_total` from trapezoidal integration of $E \, d^2N/dtdE$ in `analyze_blackhawk_v2.py`).
 3. **Derived BlackHawk Channel Contributions**: For each mapped channel $i$, computed:
