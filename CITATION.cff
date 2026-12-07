@@ -15,9 +15,10 @@ keywords:
   - evaporation lifetime
   - QCD threshold prescription
   - reproducibility
-# Replace with the minted Zenodo DOI and repository URL after GitHub release / Zenodo archival:
-# doi: "10.5281/zenodo.PENDING"
-# repository-code: "https://github.com/<USERNAME>/<REPO>"
+version: "1.0.0"
+doi: "10.5281/zenodo.24950338"
+repository-code: "https://github.com/Naidu2342/blackholelifetime"
+url: "https://doi.org/10.5281/zenodo.24950338"
 preferred-citation:
   type: article
   title: "Convention Sensitivity of Standard Model Hawking-Emission Prescriptions in Primordial Black Hole Evaporation"
@@ -26,4 +27,4 @@ preferred-citation:
       family-names: "Rapeta"
       orcid: "https://orcid.org/0009-0001-5855-2225"
   year: 2026
-  notes: "Preprint / Open Journal of Astrophysics submission (arXiv and Zenodo DOI pending)."
+  notes: "Preprint / Open Journal of Astrophysics submission (not peer-reviewed or accepted); archived release v1.0.0 at https://doi.org/10.5281/zenodo.24950338."
